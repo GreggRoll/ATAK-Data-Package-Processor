@@ -1,0 +1,65 @@
+<MissionPackageManifest version="2">
+   <Configuration>
+      <Parameter name="uid" value="eb93a69e-6b43-4f5f-8803-b3232dc77f35"/>
+      <Parameter name="name" value="DP-ARTLY11"/>
+   </Configuration>
+   <Contents>
+      <Content ignore="false" zipEntry="21d67c19-708b-4114-964d-019c49b77a4d/21d67c19-708b-4114-964d-019c49b77a4d.cot">
+         <Parameter name="uid" value="21d67c19-708b-4114-964d-019c49b77a4d"/>
+      </Content>
+      <Content ignore="false" zipEntry="aa2d21e6-735c-4445-9245-00be0fc131e3/aa2d21e6-735c-4445-9245-00be0fc131e3.cot">
+         <Parameter name="uid" value="aa2d21e6-735c-4445-9245-00be0fc131e3"/>
+      </Content>
+      <Content ignore="false" zipEntry="fd603f08-3449-49de-8fcb-db14eaa995bc/fd603f08-3449-49de-8fcb-db14eaa995bc.cot">
+         <Parameter name="uid" value="fd603f08-3449-49de-8fcb-db14eaa995bc"/>
+      </Content>
+      <Content ignore="false" zipEntry="multipix-74d2a3f9-e6aa-4df8-ae6b-07ea91e8cc0c/multipix-74d2a3f9-e6aa-4df8-ae6b-07ea91e8cc0c.cot">
+         <Parameter name="uid" value="multipix-74d2a3f9-e6aa-4df8-ae6b-07ea91e8cc0c"/>
+      </Content>
+      <Content ignore="false" zipEntry="multipix-819b79cf-526d-458d-a10c-fb22f05bd29e/multipix-819b79cf-526d-458d-a10c-fb22f05bd29e.cot">
+         <Parameter name="uid" value="multipix-819b79cf-526d-458d-a10c-fb22f05bd29e"/>
+      </Content>
+      <Content ignore="false" zipEntry="multipix-9514f1d0-594f-4e71-8ad9-c2fa8065d1a7/multipix-9514f1d0-594f-4e71-8ad9-c2fa8065d1a7.cot">
+         <Parameter name="uid" value="multipix-9514f1d0-594f-4e71-8ad9-c2fa8065d1a7"/>
+      </Content>
+      <Content ignore="false" zipEntry="f2115fb71bc7e13313482ec157e99808/20260501_105142.jpg">
+         <Parameter name="uid" value="aa2d21e6-735c-4445-9245-00be0fc131e3"/>
+      </Content>
+      <Content ignore="false" zipEntry="375abf8f32690f37000f4398a23100d0/20260429_151439.jpg">
+         <Parameter name="uid" value="fd603f08-3449-49de-8fcb-db14eaa995bc"/>
+      </Content>
+      <Content ignore="false" zipEntry="c313d41f6bfd90a0bb8aeada65619d84/multipix_1777478914621_1.jpg">
+         <Parameter name="uid" value="multipix-74d2a3f9-e6aa-4df8-ae6b-07ea91e8cc0c"/>
+      </Content>
+      <Content ignore="false" zipEntry="3f03bae6e4e180abbcea947a2386a833/multipix_1777478929576_2.jpg">
+         <Parameter name="uid" value="multipix-74d2a3f9-e6aa-4df8-ae6b-07ea91e8cc0c"/>
+      </Content>
+      <Content ignore="false" zipEntry="3c889f27248982977ad81a582cfbedb1/multipix_1777478938816_3.jpg">
+         <Parameter name="uid" value="multipix-74d2a3f9-e6aa-4df8-ae6b-07ea91e8cc0c"/>
+      </Content>
+      <Content ignore="false" zipEntry="9a4024fbcfb4cb27ef33dfe3c3d43a0a/multipix_1777478950822_4.jpg">
+         <Parameter name="uid" value="multipix-74d2a3f9-e6aa-4df8-ae6b-07ea91e8cc0c"/>
+      </Content>
+      <Content ignore="false" zipEntry="aaabe91b8f29350ea71d76de3c015443/multipix_1777645938501_1.jpg">
+         <Parameter name="uid" value="multipix-819b79cf-526d-458d-a10c-fb22f05bd29e"/>
+      </Content>
+      <Content ignore="false" zipEntry="d7764e3ddd7a4a975f4e85b47bc64856/multipix_1777645944932_2.jpg">
+         <Parameter name="uid" value="multipix-819b79cf-526d-458d-a10c-fb22f05bd29e"/>
+      </Content>
+      <Content ignore="false" zipEntry="2ff91de7f25ec35d3506f2490fb7f267/multipix_1777645949297_3.jpg">
+         <Parameter name="uid" value="multipix-819b79cf-526d-458d-a10c-fb22f05bd29e"/>
+      </Content>
+      <Content ignore="false" zipEntry="e8cde633f3121f4864b07d16ad6e06ba/multipix_1777645954577_4.jpg">
+         <Parameter name="uid" value="multipix-819b79cf-526d-458d-a10c-fb22f05bd29e"/>
+      </Content>
+      <Content ignore="false" zipEntry="39ba34fbac81c65b775aadbc0aac3703/multipix_1777491166626_1.jpg">
+         <Parameter name="uid" value="multipix-9514f1d0-594f-4e71-8ad9-c2fa8065d1a7"/>
+      </Content>
+      <Content ignore="false" zipEntry="e3fdded224a2d981da233c97110ba034/multipix_1777491172265_2.jpg">
+         <Parameter name="uid" value="multipix-9514f1d0-594f-4e71-8ad9-c2fa8065d1a7"/>
+      </Content>
+      <Content ignore="false" zipEntry="d1e13b94222097254898760ca6f5b693/multipix_1777491177070_3.jpg">
+         <Parameter name="uid" value="multipix-9514f1d0-594f-4e71-8ad9-c2fa8065d1a7"/>
+      </Content>
+   </Contents>
+</MissionPackageManifest>

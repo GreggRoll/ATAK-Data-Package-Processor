@@ -1,0 +1,340 @@
+{
+    "Routes": [
+        {
+            "callsign": "ARTLY",
+            "points": [
+                {
+                    "lat": 27.8581724,
+                    "lon": -82.792508,
+                    "images": [
+                        {
+                            "path": "f2115fb71bc7e13313482ec157e99808/20260501_105142.jpg",
+                            "image_info": {
+                                "ImageDescription": "Quick pic",
+                                "ExifOffset": 47080.0,
+                                "GPSInfo_GPSImgDirection": 317.237118847539,
+                                "DateTime": "2026:05:01 10:51:48",
+                                "DateTimeOriginal": "2026:05:01 10:51:48"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "lat": 27.8581667,
+                    "lon": -82.7925217,
+                    "images": [
+                        {
+                            "path": "375abf8f32690f37000f4398a23100d0/20260429_151439.jpg",
+                            "image_info": {
+                                "ImageDescription": "",
+                                "ExifOffset": 21993.0,
+                                "GPSInfo_GPSImgDirection": 13.825406857323431,
+                                "DateTime": "2026:04:29 15:14:52",
+                                "DateTimeOriginal": "2026:04:29 15:14:52"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "lat": 27.858156,
+                    "lon": -82.7925974,
+                    "images": [
+                        {
+                            "path": "c313d41f6bfd90a0bb8aeada65619d84/multipix_1777478914621_1.jpg",
+                            "image_info": {
+                                "ImageDescription": "",
+                                "ExifOffset": 210.0,
+                                "GPSInfo_GPSImgDirection": 35.31,
+                                "DateTime": "2026:04:29 12:08:34",
+                                "DateTimeOriginal": "2026:04:29 12:08:34"
+                            }
+                        },
+                        {
+                            "path": "3f03bae6e4e180abbcea947a2386a833/multipix_1777478929576_2.jpg",
+                            "image_info": {
+                                "ImageDescription": "",
+                                "ExifOffset": 210.0,
+                                "GPSInfo_GPSImgDirection": 310.69,
+                                "DateTime": "2026:04:29 12:08:49",
+                                "DateTimeOriginal": "2026:04:29 12:08:49"
+                            }
+                        },
+                        {
+                            "path": "3c889f27248982977ad81a582cfbedb1/multipix_1777478938816_3.jpg",
+                            "image_info": {
+                                "ImageDescription": "",
+                                "ExifOffset": 210.0,
+                                "GPSInfo_GPSImgDirection": 224.36,
+                                "DateTime": "2026:04:29 12:08:58",
+                                "DateTimeOriginal": "2026:04:29 12:08:58"
+                            }
+                        },
+                        {
+                            "path": "9a4024fbcfb4cb27ef33dfe3c3d43a0a/multipix_1777478950822_4.jpg",
+                            "image_info": {
+                                "ImageDescription": "",
+                                "ExifOffset": 210.0,
+                                "GPSInfo_GPSImgDirection": 125.07,
+                                "DateTime": "2026:04:29 12:09:10",
+                                "DateTimeOriginal": "2026:04:29 12:09:10"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "lat": 0.0,
+                    "lon": 0.0,
+                    "images": [
+                        {
+                            "path": "aaabe91b8f29350ea71d76de3c015443/multipix_1777645938501_1.jpg",
+                            "image_info": {
+                                "ImageDescription": "Greg office",
+                                "ExifOffset": 234.0,
+                                "GPSInfo_GPSImgDirection": 300.76,
+                                "DateTime": "2026:05:01 10:32:18",
+                                "DateTimeOriginal": "2026:05:01 10:32:18"
+                            }
+                        },
+                        {
+                            "path": "d7764e3ddd7a4a975f4e85b47bc64856/multipix_1777645944932_2.jpg",
+                            "image_info": {
+                                "ImageDescription": "Greg office",
+                                "ExifOffset": 234.0,
+                                "GPSInfo_GPSImgDirection": 355.77,
+                                "DateTime": "2026:05:01 10:32:24",
+                                "DateTimeOriginal": "2026:05:01 10:32:24"
+                            }
+                        },
+                        {
+                            "path": "2ff91de7f25ec35d3506f2490fb7f267/multipix_1777645949297_3.jpg",
+                            "image_info": {
+                                "ImageDescription": "Greg office",
+                                "ExifOffset": 234.0,
+                                "GPSInfo_GPSImgDirection": 58.21,
+                                "DateTime": "2026:05:01 10:32:29",
+                                "DateTimeOriginal": "2026:05:01 10:32:29"
+                            }
+                        },
+                        {
+                            "path": "e8cde633f3121f4864b07d16ad6e06ba/multipix_1777645954577_4.jpg",
+                            "image_info": {
+                                "ImageDescription": "Greg office",
+                                "ExifOffset": 234.0,
+                                "GPSInfo_GPSImgDirection": 179.24,
+                                "DateTime": "2026:05:01 10:32:34",
+                                "DateTimeOriginal": "2026:05:01 10:32:34"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "lat": 27.8581875,
+                    "lon": -82.7926739,
+                    "images": [
+                        {
+                            "path": "39ba34fbac81c65b775aadbc0aac3703/multipix_1777491166626_1.jpg",
+                            "image_info": {
+                                "ImageDescription": "screens",
+                                "ExifOffset": 230.0,
+                                "GPSInfo_GPSImgDirection": 28.4,
+                                "DateTime": "2026:04:29 15:32:46",
+                                "DateTimeOriginal": "2026:04:29 15:32:46"
+                            }
+                        },
+                        {
+                            "path": "e3fdded224a2d981da233c97110ba034/multipix_1777491172265_2.jpg",
+                            "image_info": {
+                                "ImageDescription": "trampoline ",
+                                "ExifOffset": 234.0,
+                                "GPSInfo_GPSImgDirection": 254.6,
+                                "DateTime": "2026:04:29 15:32:52",
+                                "DateTimeOriginal": "2026:04:29 15:32:52"
+                            }
+                        },
+                        {
+                            "path": "d1e13b94222097254898760ca6f5b693/multipix_1777491177070_3.jpg",
+                            "image_info": {
+                                "ImageDescription": "wall",
+                                "ExifOffset": 227.0,
+                                "GPSInfo_GPSImgDirection": 69.88,
+                                "DateTime": "2026:04:29 15:32:57",
+                                "DateTimeOriginal": "2026:04:29 15:32:57"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "Points": {
+        "QuicPix": [
+            {
+                "lat": 27.8581724,
+                "lon": -82.792508,
+                "callsign": "ARTLY.1.105154",
+                "images": [
+                    {
+                        "path": "f2115fb71bc7e13313482ec157e99808/20260501_105142.jpg",
+                        "image_info": {
+                            "ImageDescription": "Quick pic",
+                            "ExifOffset": 47080.0,
+                            "GPSInfo_GPSImgDirection": 317.237118847539,
+                            "DateTime": "2026:05:01 10:51:48",
+                            "DateTimeOriginal": "2026:05:01 10:51:48"
+                        }
+                    }
+                ]
+            },
+            {
+                "lat": 27.8581667,
+                "lon": -82.7925217,
+                "callsign": "ARTLY.29.151454",
+                "images": [
+                    {
+                        "path": "375abf8f32690f37000f4398a23100d0/20260429_151439.jpg",
+                        "image_info": {
+                            "ImageDescription": "",
+                            "ExifOffset": 21993.0,
+                            "GPSInfo_GPSImgDirection": 13.825406857323431,
+                            "DateTime": "2026:04:29 15:14:52",
+                            "DateTimeOriginal": "2026:04:29 15:14:52"
+                        }
+                    }
+                ]
+            }
+        ],
+        "MultiPix": [
+            {
+                "lat": 27.858156,
+                "lon": -82.7925974,
+                "callsign": "MultiPix 1777479006",
+                "images": [
+                    {
+                        "path": "c313d41f6bfd90a0bb8aeada65619d84/multipix_1777478914621_1.jpg",
+                        "image_info": {
+                            "ImageDescription": "",
+                            "ExifOffset": 210.0,
+                            "GPSInfo_GPSImgDirection": 35.31,
+                            "DateTime": "2026:04:29 12:08:34",
+                            "DateTimeOriginal": "2026:04:29 12:08:34"
+                        }
+                    },
+                    {
+                        "path": "3f03bae6e4e180abbcea947a2386a833/multipix_1777478929576_2.jpg",
+                        "image_info": {
+                            "ImageDescription": "",
+                            "ExifOffset": 210.0,
+                            "GPSInfo_GPSImgDirection": 310.69,
+                            "DateTime": "2026:04:29 12:08:49",
+                            "DateTimeOriginal": "2026:04:29 12:08:49"
+                        }
+                    },
+                    {
+                        "path": "3c889f27248982977ad81a582cfbedb1/multipix_1777478938816_3.jpg",
+                        "image_info": {
+                            "ImageDescription": "",
+                            "ExifOffset": 210.0,
+                            "GPSInfo_GPSImgDirection": 224.36,
+                            "DateTime": "2026:04:29 12:08:58",
+                            "DateTimeOriginal": "2026:04:29 12:08:58"
+                        }
+                    },
+                    {
+                        "path": "9a4024fbcfb4cb27ef33dfe3c3d43a0a/multipix_1777478950822_4.jpg",
+                        "image_info": {
+                            "ImageDescription": "",
+                            "ExifOffset": 210.0,
+                            "GPSInfo_GPSImgDirection": 125.07,
+                            "DateTime": "2026:04:29 12:09:10",
+                            "DateTimeOriginal": "2026:04:29 12:09:10"
+                        }
+                    }
+                ]
+            },
+            {
+                "lat": 0.0,
+                "lon": 0.0,
+                "callsign": "MultiPix 1777645977",
+                "images": [
+                    {
+                        "path": "aaabe91b8f29350ea71d76de3c015443/multipix_1777645938501_1.jpg",
+                        "image_info": {
+                            "ImageDescription": "Greg office",
+                            "ExifOffset": 234.0,
+                            "GPSInfo_GPSImgDirection": 300.76,
+                            "DateTime": "2026:05:01 10:32:18",
+                            "DateTimeOriginal": "2026:05:01 10:32:18"
+                        }
+                    },
+                    {
+                        "path": "d7764e3ddd7a4a975f4e85b47bc64856/multipix_1777645944932_2.jpg",
+                        "image_info": {
+                            "ImageDescription": "Greg office",
+                            "ExifOffset": 234.0,
+                            "GPSInfo_GPSImgDirection": 355.77,
+                            "DateTime": "2026:05:01 10:32:24",
+                            "DateTimeOriginal": "2026:05:01 10:32:24"
+                        }
+                    },
+                    {
+                        "path": "2ff91de7f25ec35d3506f2490fb7f267/multipix_1777645949297_3.jpg",
+                        "image_info": {
+                            "ImageDescription": "Greg office",
+                            "ExifOffset": 234.0,
+                            "GPSInfo_GPSImgDirection": 58.21,
+                            "DateTime": "2026:05:01 10:32:29",
+                            "DateTimeOriginal": "2026:05:01 10:32:29"
+                        }
+                    },
+                    {
+                        "path": "e8cde633f3121f4864b07d16ad6e06ba/multipix_1777645954577_4.jpg",
+                        "image_info": {
+                            "ImageDescription": "Greg office",
+                            "ExifOffset": 234.0,
+                            "GPSInfo_GPSImgDirection": 179.24,
+                            "DateTime": "2026:05:01 10:32:34",
+                            "DateTimeOriginal": "2026:05:01 10:32:34"
+                        }
+                    }
+                ]
+            },
+            {
+                "lat": 27.8581875,
+                "lon": -82.7926739,
+                "callsign": "MultiPix 1777491222",
+                "images": [
+                    {
+                        "path": "39ba34fbac81c65b775aadbc0aac3703/multipix_1777491166626_1.jpg",
+                        "image_info": {
+                            "ImageDescription": "screens",
+                            "ExifOffset": 230.0,
+                            "GPSInfo_GPSImgDirection": 28.4,
+                            "DateTime": "2026:04:29 15:32:46",
+                            "DateTimeOriginal": "2026:04:29 15:32:46"
+                        }
+                    },
+                    {
+                        "path": "e3fdded224a2d981da233c97110ba034/multipix_1777491172265_2.jpg",
+                        "image_info": {
+                            "ImageDescription": "trampoline ",
+                            "ExifOffset": 234.0,
+                            "GPSInfo_GPSImgDirection": 254.6,
+                            "DateTime": "2026:04:29 15:32:52",
+                            "DateTimeOriginal": "2026:04:29 15:32:52"
+                        }
+                    },
+                    {
+                        "path": "d1e13b94222097254898760ca6f5b693/multipix_1777491177070_3.jpg",
+                        "image_info": {
+                            "ImageDescription": "wall",
+                            "ExifOffset": 227.0,
+                            "GPSInfo_GPSImgDirection": 69.88,
+                            "DateTime": "2026:04:29 15:32:57",
+                            "DateTimeOriginal": "2026:04:29 15:32:57"
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<event version='2.0' uid='21d67c19-708b-4114-964d-019c49b77a4d' type='b-m-r'
+    time='2026-05-01T14:54:40.702Z' start='2026-05-01T14:54:40.702Z'
+    stale='2026-05-02T14:54:40.702Z' how='h-e'>
+    <point lat='0.0' lon='0.0' hae='9999999.0' ce='9999999.0' le='9999999.0' />
+    <detail>
+        <link uid='e8e2caeb-2bf4-4ceb-9a86-35f08c47ebb1' callsign='Route 1 SP' type='b-m-p-w'
+            point='27.8581909,-82.7925018,-22.324' remarks='' relation='c' />
+        <link uid='e6e86213-1416-4d4b-ac05-5b65a24cc5ba' callsign='CP1' type='b-m-p-w'
+            point='27.858172,-82.792507,-18.326' remarks='' relation='c' />
+        <link uid='a85fa0cd-6386-4461-9508-d4c24fa6a4b5' callsign='CP2' type='b-m-p-w'
+            point='27.8581791,-82.7924808,-22.342' remarks='' relation='c' />
+        <link uid='14956e4e-a582-45b3-b65c-02577d2e9bbb' callsign='CP3' type='b-m-p-w'
+            point='27.8581999,-82.7924817,-22.341' remarks='' relation='c' />
+        <link uid='c4c8e0e6-dcbb-416b-9a60-ac2fcb5ea4b7' callsign='TGT' type='b-m-p-w'
+            point='27.8581988,-82.7924956,-22.329' remarks='' relation='c' />
+        <link_attr planningmethod='Infil' color='-1' method='Walking' prefix='CP' type='On Foot'
+            stroke='3' direction='Infil' routetype='Primary' order='Ascending Check Points' />
+        <remarks></remarks>
+        <color value='-1' />
+        <contact callsign='Route 1' />
+        <strokeColor value='-1' />
+        <strokeWeight value='3.0' />
+        <strokeStyle value='solid' />
+        <archive />
+        <labels_on value='false' />
+        <__routeinfo>
+            <__navcues>
+                <__navcue voice='Hard Turn Left' id='14956e4e-a582-45b3-b65c-02577d2e9bbb'
+                    text='Hard Turn Left'>
+                    <trigger mode='d' value='70' />
+                </__navcue>
+            </__navcues>
+        </__routeinfo>
+    </detail>
+</event>
