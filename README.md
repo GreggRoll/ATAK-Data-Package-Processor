@@ -12,43 +12,29 @@ Key features:
 - Organizes data into QuicPix and MultiPix categories
 - Generates routes based on parent callsigns
 
+## Getting the data package
+You are unable to export datapackages larger than 15 MB from your device.
+but by navigating to the following path on your device, you can copy the datapackage folder to your computer for processing.
+Sample path on a Samsung Galaxy Tab S8:
+Path: This PC\Galaxy Tab S8\Internal storage\atak\tools\datapackage
+
+
 ## Requirements
 
-- Python 3.10+
-- Streamlit
-- pandas
-- Folium
-- Pillow
+- Python 3.6+
+- PIL (Pillow) library for image processing
+- Standard library modules: argparse, json, pathlib, xml.etree.ElementTree
 
 ## Installation
 
-1. Ensure Python 3.10+ is installed
+1. Ensure Python 3.6+ is installed
 2. Install required dependencies:
    ```bash
-   pip install -r requirements.txt
+   pip install pillow
    ```
 3. Clone or download the project files
 
 ## Usage
-
-### Streamlit app
-
-Run the app:
-
-```bash
-streamlit run streamlit_app.py
-```
-
-Then drop in a data package ZIP such as `DP-FULL.zip`. The app builds:
-
-- a LOI table from `isp-routes` marker COT files
-- an Images table from QuickPic and MultiPix image COT/image pairs
-- a Routes table from route COT files
-- a map with toggles for markers, images, and routes
-- LOI type icons and grouped image markers with image previews
-- a GeoPackage (`.gpkg`) geodatabase export from the edited table values
-
-### Command-line JSON export
 
 Run the script from the command line:
 
@@ -92,4 +78,5 @@ Each point includes:
 
 - The script expects the data package to have a `MANIFEST/manifest.xml` file
 - Images are identified by common extensions (.jpg, .jpeg, .png, etc.)
-- EXIF data is extracted and converted to JSON-serializable formats
+- EXIF data is extracted and converted to JSON-serializable formats</content>
+<parameter name="filePath">c:\Users\adams\Code\ATAK\export\README.md
