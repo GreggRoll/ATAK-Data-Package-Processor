@@ -64,9 +64,17 @@ MAP_CSS = """
     font-size: 12px;
     line-height: 1.35;
 }
+.leaflet-popup-content {
+    max-height: 440px;
+    overflow-y: auto;
+}
 .image-popup {
     font-family: Arial, sans-serif;
+    max-height: 420px;
     max-width: 390px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding-right: 6px;
 }
 .image-popup__item {
     border-bottom: 1px solid #e2e8f0;
@@ -82,8 +90,8 @@ MAP_CSS = """
     border-radius: 6px;
     display: block;
     margin-top: 6px;
-    max-height: 220px;
-    max-width: 360px;
+    max-height: 170px;
+    max-width: 330px;
 }
 .route-popup {
     font-family: Arial, sans-serif;
@@ -295,7 +303,7 @@ def _image_group_popup(rows: list[dict[str, Any]]) -> folium.Popup:
         items.append(details)
 
     content = '<div class="image-popup">' + "".join(items) + "</div>"
-    return folium.Popup(content, max_width=420)
+    return folium.Popup(content, max_width=420, max_height=450)
 
 
 def _map_center(coords: list[tuple[float, float]]) -> tuple[float, float]:
