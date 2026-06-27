@@ -1,82 +1,168 @@
 # ATAK Data Package Processor
 
-This project processes ATAK (Android Tactical Assault Kit) data package exports to extract and organize image metadata and location data into a structured JSON format.
+Convert ATAK data package ZIP files into an interactive map, editable tables, image previews, and a GeoPackage export.
 
-## Description
+![ATAK Data Package Processor](assets/demo.png)
 
-The main script `process_data_package.py` parses an extracted ATAK data package folder, extracts EXIF metadata from images, and combines it with Cursor on Target (CoT) location data to create a JSON file containing routes and image points.
+## What It Does
 
-Key features:
-- Extracts image metadata including format, size, EXIF data (GPS coordinates, timestamps, etc.)
-- Parses CoT XML files for location and callsign information
-- Organizes data into QuicPix and MultiPix categories
-- Generates routes based on parent callsigns
+This Streamlit app processes ATAK data packages such as `DP-FULL.zip` and extracts three operational layers:
 
-## Getting the data package
-You are unable to export datapackages larger than 15 MB from your device.
-but by navigating to the following path on your device, you can copy the datapackage folder to your computer for processing.
-Sample path on a Samsung Galaxy Tab S8:
-Path: This PC\Galaxy Tab S8\Internal storage\atak\tools\datapackage
+- `LOI`: markers from `isp-routes` CoT files
+- `Images`: QuickPic and MultiPix image locations, headings, descriptions, and previews
+- `Routes`: route CoT files with route name, description, and polyline geometry
 
+The app lets you review the package visually, edit extracted fields, toggle map layers on and off, inspect grouped images on the map, and export the edited result as a GeoPackage (`.gpkg`).
 
-## Requirements
+## Features
 
-- Python 3.6+
-- PIL (Pillow) library for image processing
-- Standard library modules: argparse, json, pathlib, xml.etree.ElementTree
+- Drag-and-drop ZIP upload for ATAK data packages
+- Interactive map with toggles for markers, images, and routes
+- LOI type icons for common marker types such as hospital, police, school, gas, restricted, and LOI
+- Grouped image markers when multiple images share the same latitude and longitude
+- Scrollable image popups for MultiPix groups
+- Editable tables for LOI, Images, and Routes
+- GeoPackage export with separate `LOI`, `images`, and `routes` layers
+- Legacy command-line JSON export from extracted package folders
+
+## Input Data
+
+The app expects an ATAK data package ZIP with a manifest at:
+
+```text
+MANIFEST/manifest.xml
+```
+
+Typical package entries include:
+
+```text
+isp-routes-school-.../isp-routes-school-....cot
+multipix-.../multipix-....cot
+some-image-folder/multipix_....jpg
+route-folder/route.cot
+```
+
+If an ATAK device cannot export a package larger than 15 MB, copy the package folder directly from the device and zip it on your computer. On a Samsung Galaxy Tab S8, the folder is commonly under:
+
+```text
+This PC\Galaxy Tab S8\Internal storage\atak\tools\datapackage
+```
 
 ## Installation
 
-1. Ensure Python 3.6+ is installed
-2. Install required dependencies:
-   ```bash
-   pip install pillow
-   ```
-3. Clone or download the project files
-
-## Usage
-
-Run the script from the command line:
+Use Python 3.10 or newer.
 
 ```bash
-python process_data_package.py [options]
+pip install -r requirements.txt
 ```
 
-### Arguments
+Dependencies:
 
-- `package_path`: Path to the extracted data package folder (default: "DP-ARTLY11")
-- `-o, --output`: Output JSON file path (default: "data_package_points.json")
-- `--absolute-images`: Use absolute filesystem paths for images instead of manifest zipEntry paths
-- `--include-empty-cot`: Include CoT markers even when no images reference them
+- `streamlit`
+- `pandas`
+- `folium`
+- `pillow`
 
-### Example
+## Run The App
 
 ```bash
-python process_data_package.py DP-ARTLY11 -o output.json --absolute-images
+streamlit run streamlit_app.py
 ```
 
-## Output Format
+Then open the local Streamlit URL and upload a data package ZIP, for example:
 
-The output JSON contains two main sections:
+```text
+DP-FULL.zip
+```
 
-- `Routes`: Array of route objects with callsign and points
-- `Points`: Object with "QuicPix" and "MultiPix" arrays containing point data
+## App Workflow
 
-Each point includes:
-- Latitude and longitude
-- Callsign
-- Array of images with paths and metadata
+1. Upload an ATAK data package ZIP.
+2. Use the top toggles to show or hide Markers, Images, and Routes.
+3. Review the map.
+4. Click image markers to view previews. MultiPix images with the same coordinate are grouped together.
+5. Edit the extracted table fields as needed.
+6. Click `Export geodatabase (.gpkg)` to download the edited output.
 
-## Files
+## Extracted Tables
 
-- `process_data_package.py`: Main processing script
-- `data_package_points.json`: Example output file
-- `DP-ARTLY11/`: Sample data package folder
-- Various notebooks for data exploration and processing
+### LOI
+
+Markers from `isp-routes` CoT files become the `LOI` table.
+
+| Field | Source |
+| --- | --- |
+| `Name` | Defaults to marker type/callsign; editable |
+| `Type` | `event/detail/contact/@callsign` |
+| `lat` | `event/point/@lat` |
+| `lon` | `event/point/@lon` |
+| `date` | `event/@time` or `event/@start` |
+
+### Images
+
+QuickPic and MultiPix image entries become the `Images` table. MultiPix rows can share the same `lat`, `lon`, and description while keeping separate headings.
+
+| Field | Source |
+| --- | --- |
+| `Description` | Image EXIF description, CoT remarks, or CoT callsign |
+| `lat` | Image-linked CoT `event/point/@lat` |
+| `lon` | Image-linked CoT `event/point/@lon` |
+| `heading` | Image EXIF GPS image direction, falling back to CoT sensor azimuth |
+
+Image previews are used by the map only and are not exported as table fields.
+
+### Routes
+
+Route CoT files become the `Routes` table.
+
+| Field | Source |
+| --- | --- |
+| `name` | Route CoT contact callsign |
+| `description` | Route remarks or route attributes |
+| `polyline` | Route child link points formatted as `lat,lon; lat,lon` |
+
+## Export
+
+The export button creates a GeoPackage (`.gpkg`) with three feature layers:
+
+- `LOI`: point features
+- `images`: point features
+- `routes`: line features
+
+The exported geometries use WGS 84 latitude/longitude coordinates (`EPSG:4326`).
+
+## Legacy CLI JSON Export
+
+The original command-line processor still works for extracted package folders.
+
+```bash
+python process_data_package.py [package_path] --output data_package_points.json
+```
+
+Options:
+
+- `package_path`: extracted package folder, defaults to `DP-ARTLY11`
+- `-o, --output`: output JSON path, defaults to `data_package_points.json`
+- `--absolute-images`: write absolute image paths instead of manifest-relative paths
+- `--include-empty-cot`: include CoT markers even when no images reference them
+
+Example:
+
+```bash
+python process_data_package.py DP-FULL -o data_package_points.json --absolute-images
+```
+
+## Project Files
+
+- `streamlit_app.py`: Streamlit user interface and map rendering
+- `process_data_package.py`: CoT parsing, image metadata extraction, ZIP processing, and GeoPackage export
+- `requirements.txt`: Python dependencies
+- `assets/demo.png`: README screenshot
+- `DP-FULL.zip` / `DP-MANTA.zip`: sample data packages when present locally
 
 ## Notes
 
-- The script expects the data package to have a `MANIFEST/manifest.xml` file
-- Images are identified by common extensions (.jpg, .jpeg, .png, etc.)
-- EXIF data is extracted and converted to JSON-serializable formats</content>
-<parameter name="filePath">c:\Users\adams\Code\ATAK\export\README.md
+- The app reads uploaded ZIP files directly; you do not need to extract them first.
+- Invalid or missing coordinates are skipped on the map and exported with null geometry where applicable.
+- Image thumbnails are generated in memory for map popups.
+- GeoPackage export does not embed the original image files.
